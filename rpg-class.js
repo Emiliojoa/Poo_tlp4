@@ -179,6 +179,7 @@ class Personaje extends Arma {
         });
         console.log(`${this.nombre} guardó en su inventario los objetos obtenidos de ${rival.nombre}`);
     }
+    a
 }
 
 const mago = new Personaje("Merlín", 2500, 40, 10, 5, 5, 100, "Báculo sagrado", "Mágico", 1000, "larga distancia", 30);
